@@ -2,17 +2,39 @@
 
 Este portfolio foi preparado como uma camada publica e sanitizada. Os projetos aqui descritos nao sao copias brutas de ambientes de trabalho. Eles sao cases tecnicos com dados ficticios, nomes genericos e documentacao voltada para recrutadores e revisores tecnicos.
 
-Este material nao contem dados reais de clientes, credenciais, endpoints privados, logs operacionais, placas, seriais, chips ou arquivos de producao. Exemplos, saidas, metricas e identificadores foram removidos, substituidos ou mantidos como placeholders.
+Este material nao contem dados reais de clientes, credenciais, endpoints privados, logs operacionais, placas, seriais, chips ou arquivos de producao. Exemplos, saidas, metricas e identificadores foram removidos, substituidos ou generalizados.
 
 ## Linha profissional
 
 Meu diferencial e conectar hardware, firmware, dados, sistemas e suporte tecnico. Os cases priorizam diagnostico, integracao, validacao e automacao, sem exagerar senioridade e sem expor dados reais.
 
-## Cases preparados nesta etapa
+## Cases publicos preparados
 
-### 1. `can-reader-j1939-bench-firmware`
+### 1. Python / Automacao / Telemetria
 
-Firmware e documentacao de bancada para CAN/J1939/RS232.
+[`python-telemetry-support-automation`](https://github.com/guilherme-lacerda-tech/python-telemetry-support-automation)
+
+Mostra:
+
+- Pipeline Python com dados ficticios.
+- Organizacao de eventos sinteticos de telemetria.
+- Exemplo de triagem tecnica para suporte N2/N3.
+- Estrutura para APIs, JSON, CSV, SQLite e relatorios.
+
+### 2. Dados / SQL / Power BI
+
+[`iot-operations-data-dashboard`](https://github.com/guilherme-lacerda-tech/iot-operations-data-dashboard)
+
+Mostra:
+
+- Modelo de dados ficticio para operacao IoT.
+- Consultas SQL para indicadores e fila de atencao.
+- Planejamento de dashboard Power BI sem arquivo PBIX real.
+- Dados sinteticos documentados em `data/sample/`.
+
+### 3. Firmware / CAN / J1939
+
+[`can-reader-j1939-bench-firmware`](https://github.com/guilherme-lacerda-tech/can-reader-j1939-bench-firmware)
 
 Mostra:
 
@@ -20,33 +42,35 @@ Mostra:
 - Leitura CAN com MCP2515.
 - Saida RS232 em formato legado de 8 campos.
 - Comandos de teste, status e diagnostico.
-- Documentacao tecnica de validacao.
+- Compilacao validada com `arduino-cli`.
+- Validacao fisica de bancada ainda pendente.
 
-### 2. `esp32-can-rfid-sim7070-lab`
+### 4. ESP32 / IoT / Bancada
 
-Testes modulares com ESP32 para hardware de IoT e telemetria.
+[`esp32-can-rfid-sim7070-lab`](https://github.com/guilherme-lacerda-tech/esp32-can-rfid-sim7070-lab)
 
 Mostra:
 
-- Validacao de CAN via MCP2515.
+- Validacao modular de CAN via MCP2515.
 - Leitura RFID RDM6300.
 - Teste integrado CAN + RFID.
 - Comunicacao AT com SIM7070G.
 - Scanner I2C para perifericos de bancada.
+- Compilacao validada com `arduino-cli`.
+- Validacao fisica de bancada ainda pendente.
 
-## Cases planejados
+### 5. KiCad / Prototipagem
 
-### `python-telemetry-support-automation`
+[`kicad-can-id-devkit-prototype`](https://github.com/guilherme-lacerda-tech/kicad-can-id-devkit-prototype)
 
-Automacoes em Python para suporte tecnico, telemetria, APIs, relatorios e analise operacional. Deve ser preparado com sanitizacao pesada.
+Mostra:
 
-### `iot-operations-data-dashboard`
-
-Modelo de dados e dashboards com SQL/Power BI usando somente dados sinteticos.
-
-### `kicad-can-id-devkit-prototype`
-
-Case de prototipagem KiCad, BOM, DRC/ERC e documentacao tecnica. Deve ser apresentado como estudo tecnico, nao como projeto liberado para fabricacao.
+- Arquitetura generica de devkit CAN + identificacao.
+- BOM generica para estudo.
+- Checklist de bancada.
+- Notas de DRC/ERC como processo de validacao.
+- Case documental, nao liberado para fabricacao.
+- Validacao fisica ainda pendente.
 
 ## Regras de publicacao
 

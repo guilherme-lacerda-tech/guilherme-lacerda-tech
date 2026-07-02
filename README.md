@@ -27,23 +27,45 @@ Atuo na ponte entre operacao, suporte tecnico, dados, software e hardware. Meu f
 
 ## Projetos em destaque
 
-### CAN Reader J1939 Bench Firmware
+### Python / Automacao / Telemetria
 
-Case sanitizado de firmware Arduino para simular e ler frames CAN J1939/FMS em bancada, validar saida RS232 e documentar um fluxo de teste tecnico.
+[`python-telemetry-support-automation`](https://github.com/guilherme-lacerda-tech/python-telemetry-support-automation)
+
+Pipeline Python sanitizado para automacao de suporte tecnico, telemetria, APIs, relatorios e dados operacionais com dados ficticios.
+
+Tecnologias: `Python` `APIs REST` `JSON` `CSV` `SQLite` `Automacao` `Suporte tecnico`
+
+### Dados / SQL / Power BI
+
+[`iot-operations-data-dashboard`](https://github.com/guilherme-lacerda-tech/iot-operations-data-dashboard)
+
+Modelo de dados, SQL e documentacao de dashboard operacional IoT usando somente dados sinteticos.
+
+Tecnologias: `SQL` `Power BI` `KPI` `CSV sintetico` `Business Intelligence` `Telemetria`
+
+### Firmware / CAN / J1939
+
+[`can-reader-j1939-bench-firmware`](https://github.com/guilherme-lacerda-tech/can-reader-j1939-bench-firmware)
+
+Case sanitizado de firmware Arduino para simular e ler frames CAN J1939/FMS em bancada, validar saida RS232 e documentar um fluxo de teste tecnico. Validacao fisica de bancada ainda pendente.
 
 Tecnologias: `Arduino` `MCP2515` `CAN Bus` `J1939` `RS232` `C/C++`
 
-### ESP32 CAN RFID SIM7070 Lab
+### ESP32 / IoT / Bancada
 
-Case sanitizado de testes modulares com ESP32, CAN via MCP2515, RFID RDM6300, SIM7070G, I2C e comunicacao serial.
+[`esp32-can-rfid-sim7070-lab`](https://github.com/guilherme-lacerda-tech/esp32-can-rfid-sim7070-lab)
+
+Case sanitizado de testes modulares com ESP32, CAN via MCP2515, RFID RDM6300, SIM7070G, I2C e comunicacao serial. Validacao fisica de bancada ainda pendente.
 
 Tecnologias: `ESP32` `Arduino` `CAN Bus` `RFID` `SIM7070G` `I2C` `UART`
 
-### Proximos cases
+### KiCad / Prototipagem
 
-- Automacao Python para telemetria e suporte tecnico.
-- Dashboard de dados operacionais com SQL e Power BI usando dados sinteticos.
-- Prototipo KiCad CAN + ID documentado como estudo tecnico.
+[`kicad-can-id-devkit-prototype`](https://github.com/guilherme-lacerda-tech/kicad-can-id-devkit-prototype)
+
+Case documental de prototipagem KiCad para CAN, identificacao e IoT, com foco em arquitetura, BOM generica e validacao. Estudo tecnico, nao liberado para fabricacao; validacao fisica ainda pendente.
+
+Tecnologias: `KiCad` `PCB` `CAN Bus` `ESP32` `Hardware` `BOM` `DRC` `ERC`
 
 ## Foco atual
 
