@@ -1,141 +1,81 @@
 # Guilherme Lacerda
 
-Python | Automation | Systems Integration | Solutions Engineering
+**Python | Automation | Systems Integration | Solutions Engineering**
 
-I build independent public projects that demonstrate operational automation,
-API integration, data processing, backend foundations and hardware/software
-integration using only synthetic data and fictional scenarios.
+I build independent public portfolio projects that demonstrate backend automation, API integration, data workflows, IoT labs, hardware-software integration and applied AI foundations using synthetic data and fictional domains.
+
+## Focus
+
+- Python automation and backend-oriented tooling.
+- Systems integration and resilient API workflows.
+- Data processing, ETL and relational persistence.
+- IoT, R&D and hardware-software integration.
+- Applied AI in progress, starting with measurable deterministic baselines.
 
 ## Portfolio Safety
 
-All public projects in this profile are independent portfolio implementations.
-They do not contain employer or client source code, real operational data,
-private endpoints, credentials, real logs, internal rules or proprietary
-architecture.
+All public repositories are independent portfolio implementations. They do not contain employer source code, real operational data, private endpoints, credentials, real logs, internal rules, customer identifiers or proprietary architecture.
 
-The goal is to demonstrate skills learned through professional experience
-without exposing confidential material.
+## Featured Projects
 
-## Current Positioning
+| Project | What it demonstrates |
+| --- | --- |
+| [operations-automation-platform](https://github.com/guilherme-lacerda-tech/operations-automation-platform) | FastAPI backend with PostgreSQL, SQLAlchemy, Docker Compose, Alembic, service/repository layers and synthetic automation rules. |
+| [api-integration-playground](https://github.com/guilherme-lacerda-tech/api-integration-playground) | Resilient integration patterns: auth, pagination, retry, backoff, 429/500/timeout handling, token refresh, normalization and metrics. |
+| [data-etl-automation-lab](https://github.com/guilherme-lacerda-tech/data-etl-automation-lab) | Batch ETL with CSV/JSON inputs, validation, deduplication, SQLAlchemy persistence, PostgreSQL and auditable reports. |
+| [ai-log-triage-lab](https://github.com/guilherme-lacerda-tech/ai-log-triage-lab) | Synthetic log triage with typed deterministic baseline, structured output, labeled dataset and evaluation metrics. |
+| [esp32-iot-integration-lab](https://github.com/guilherme-lacerda-tech/esp32-iot-integration-lab) | Public ESP32 lab structure for UART, RFID, CAN, GNSS, Cellular and future MQTT using generic docs and synthetic logs. |
+| [iot-serial-diagnostics-tool](https://github.com/guilherme-lacerda-tech/iot-serial-diagnostics-tool) | Simulation-first serial diagnostics with baud rate, timeout, health checks, evidence capture and optional real port inventory. |
 
-My strongest direction is:
+## Specialized Projects
 
-- Python automation.
-- Systems integration.
-- Backend-oriented tooling.
-- Operational data processing.
-- Technical solutions engineering.
+- [python-support-automation-simulator](https://github.com/guilherme-lacerda-tech/python-support-automation-simulator): synthetic support queue workflow with SQLAlchemy, SQLite and audit trail.
+- [j1939-can-bench-reader](https://github.com/guilherme-lacerda-tech/j1939-can-bench-reader): synthetic CAN/J1939 parser for 29-bit identifier decomposition and PGN logic.
 
-Secondary differentiators:
+## Current Technical Evidence
 
-- IoT and hardware/software integration.
-- Serial diagnostics.
-- ESP32 and embedded labs.
-- CAN/J1939 bench experimentation.
-- Applied AI for synthetic log triage.
+The main portfolio repositories include:
 
-## Flagship Portfolio Repositories
+- GitHub Issues, feature branches, Pull Requests and releases.
+- GitHub Actions CI with Ruff, PyTest and coverage.
+- Professional READMEs with Mermaid diagrams and quick-start commands.
+- Synthetic datasets and examples.
+- Security notes and disclaimers.
+- Docker where it adds value.
+- PostgreSQL and SQLAlchemy where relational persistence is justified.
 
-### Operations / Backend Automation
+## Stack
 
-[`operations-automation-platform`](https://github.com/guilherme-lacerda-tech/operations-automation-platform)
+Current: `Python` `FastAPI` `SQLAlchemy` `PostgreSQL` `Docker` `Docker Compose` `PyTest` `Ruff` `SQLite` `REST APIs` `ETL` `ESP32` `Serial` `CAN/J1939`
 
-Backend-oriented platform for synthetic operational automation. Current version
-uses Python, fictional devices, a mock operations API, generic rules and JSONL
-export. Planned evolution: FastAPI, PostgreSQL, SQLAlchemy, PyTest, Docker,
-GitHub Actions, background jobs and applied AI.
+Learning path: `Applied AI` `LLM comparison` `MQTT` `CI maturity` `test coverage expansion`
 
-### Support Automation
+## Repository Groups
 
-[`python-support-automation-simulator`](https://github.com/guilherme-lacerda-tech/python-support-automation-simulator)
+### Backend / Automation
 
-Synthetic support automation simulator with fictional tickets, configurable
-rules, queues, states, SQLite storage and reports. Designed to demonstrate
-automation logic without using real tickets or corporate workflows.
+- [operations-automation-platform](https://github.com/guilherme-lacerda-tech/operations-automation-platform)
+- [python-support-automation-simulator](https://github.com/guilherme-lacerda-tech/python-support-automation-simulator)
 
-### API Integration
+### API / Integration / Data
 
-[`api-integration-playground`](https://github.com/guilherme-lacerda-tech/api-integration-playground)
+- [api-integration-playground](https://github.com/guilherme-lacerda-tech/api-integration-playground)
+- [data-etl-automation-lab](https://github.com/guilherme-lacerda-tech/data-etl-automation-lab)
 
-Synthetic API integration playground with simulated authentication, pagination,
-retry, transient failure handling and cache behavior. Planned evolution includes
-timeouts, rate limiting, mocks, tests and structured logging.
+### IoT / Hardware-Software
 
-### Data / ETL Automation
-
-[`data-etl-automation-lab`](https://github.com/guilherme-lacerda-tech/data-etl-automation-lab)
-
-ETL automation lab using synthetic CSV and JSON inputs, validation,
-transformation, SQLite output, summary reports and manifests. Planned evolution:
-PostgreSQL, SQLAlchemy, PyTest, Docker and CI.
-
-### Serial / Hardware Diagnostics
-
-[`iot-serial-diagnostics-tool`](https://github.com/guilherme-lacerda-tech/iot-serial-diagnostics-tool)
-
-Generic serial and USB diagnostics foundation using synthetic port data,
-health checks and generated local reports. Planned evolution includes optional
-pyserial support, Windows COM scanning and evidence bundles.
-
-### ESP32 / IoT Lab
-
-[`esp32-iot-integration-lab`](https://github.com/guilherme-lacerda-tech/esp32-iot-integration-lab)
-
-Public ESP32 IoT integration lab with generic firmware, synthetic serial logs
-and a Python parser. Planned evolution: UART, RFID, CAN, GNSS, cellular module,
-I2C and MQTT using only public documentation and generic hardware.
-
-### CAN / J1939 Bench
-
-[`j1939-can-bench-reader`](https://github.com/guilherme-lacerda-tech/j1939-can-bench-reader)
-
-Public CAN/J1939 bench reader lab with fictional frames, generic CAN ID parsing,
-Arduino serial demo and bench documentation foundation.
+- [esp32-iot-integration-lab](https://github.com/guilherme-lacerda-tech/esp32-iot-integration-lab)
+- [iot-serial-diagnostics-tool](https://github.com/guilherme-lacerda-tech/iot-serial-diagnostics-tool)
+- [j1939-can-bench-reader](https://github.com/guilherme-lacerda-tech/j1939-can-bench-reader)
 
 ### Applied AI
 
-[`ai-log-triage-lab`](https://github.com/guilherme-lacerda-tech/ai-log-triage-lab)
+- [ai-log-triage-lab](https://github.com/guilherme-lacerda-tech/ai-log-triage-lab)
 
-AI-ready synthetic log triage lab with structured output, classification,
-explanations and suggested actions. Current version starts with a deterministic
-baseline; planned evolution includes Ollama, LLM APIs, validation and agent
-workflows when justified.
+## Earlier Course and Lab Repositories
 
-## Supporting Repositories
-
-These repositories remain useful as earlier portfolio satellites:
-
-- [`python-telemetry-support-automation`](https://github.com/guilherme-lacerda-tech/python-telemetry-support-automation)
-- [`iot-operations-data-dashboard`](https://github.com/guilherme-lacerda-tech/iot-operations-data-dashboard)
-- [`esp32-can-rfid-sim7070-lab`](https://github.com/guilherme-lacerda-tech/esp32-can-rfid-sim7070-lab)
-- [`can-reader-j1939-bench-firmware`](https://github.com/guilherme-lacerda-tech/can-reader-j1939-bench-firmware)
-- [`kicad-can-id-devkit-prototype`](https://github.com/guilherme-lacerda-tech/kicad-can-id-devkit-prototype)
-
-## Stack In Progress
-
-Current:
-
-`Python` `SQLite` `JSON` `CSV` `Git/GitHub` `Arduino` `ESP32` `CAN` `Serial` `Synthetic Data`
-
-Learning/evolution path:
-
-`Docker` `PostgreSQL` `SQLAlchemy` `PyTest` `FastAPI` `GitHub Actions` `Structured Logging` `MQTT` `Ollama/LLM`
-
-## GitHub Workflow
-
-The new repositories are organized with:
-
-- Public README files.
-- Roadmaps.
-- Security notes.
-- Changelogs.
-- Issue templates.
-- Pull request template.
-- Milestones.
-- Initial issues.
-- First `v0.1.0` releases.
+Course repositories and earlier experiments remain available, but the projects above are the primary portfolio signal.
 
 ## Contact
 
-- GitHub: `@guilherme-lacerda-tech`
-
+- GitHub: [@guilherme-lacerda-tech](https://github.com/guilherme-lacerda-tech)
