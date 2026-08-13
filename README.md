@@ -1,8 +1,10 @@
 # Guilherme Lacerda
 
-**Python | Automation | Systems Integration | Solutions Engineering**
+**Python | Automation | Backend | Systems Integration | IoT / R&D**
 
-I build independent public portfolio projects that demonstrate backend automation, API integration, data workflows, operations dashboards, IoT labs, hardware-software integration and applied AI foundations using synthetic data and fictional domains.
+I build software and automation that connect systems, data and hardware.
+
+My public portfolio is built from independent, synthetic projects that demonstrate backend services, resilient API workflows, data pipelines, operational dashboards and hardware-software lab foundations without exposing employer code, customer data or private infrastructure.
 
 ## Focus
 
@@ -18,14 +20,14 @@ All public repositories are independent portfolio implementations. They do not c
 
 ## Featured Projects
 
-| Project | What it demonstrates |
-| --- | --- |
-| [support-operations-intelligence-platform](https://github.com/guilherme-lacerda-tech/support-operations-intelligence-platform) | FastAPI operations intelligence platform with SQLAlchemy persistence, rule processing, incidents, retryable actions, scheduled jobs and audit history. |
-| [resumable-api-batch-extractor](https://github.com/guilherme-lacerda-tech/resumable-api-batch-extractor) | Cursor-paginated API extraction with SQLite checkpoints, retry handling, idempotent NDJSON output and synthetic API simulation. |
-| [flask-operations-dashboard-lab](https://github.com/guilherme-lacerda-tech/flask-operations-dashboard-lab) | Flask dashboard with SQLite-backed incidents, SLA signals, queue workload metrics, JSON endpoints and actionable browser UI. |
-| [operations-automation-platform](https://github.com/guilherme-lacerda-tech/operations-automation-platform) | FastAPI backend with PostgreSQL, SQLAlchemy, Docker Compose, Alembic, service/repository layers and synthetic automation rules. |
-| [api-integration-playground](https://github.com/guilherme-lacerda-tech/api-integration-playground) | Resilient integration patterns: auth, pagination, retry, backoff, 429/500/timeout handling, token refresh, normalization and metrics. |
-| [data-etl-automation-lab](https://github.com/guilherme-lacerda-tech/data-etl-automation-lab) | Batch ETL with CSV/JSON inputs, validation, deduplication, SQLAlchemy persistence, PostgreSQL and auditable reports. |
+| Project | Problem | Stack | Differentiator |
+| --- | --- | --- | --- |
+| [support-operations-intelligence-platform](https://github.com/guilherme-lacerda-tech/support-operations-intelligence-platform) | Turn noisy operational events into incidents and follow-up actions. | Python, FastAPI, SQLAlchemy, SQLite/PostgreSQL | Database-backed rules, retryable actions, scheduled health sweep, audit history and security automation. |
+| [resumable-api-batch-extractor](https://github.com/guilherme-lacerda-tech/resumable-api-batch-extractor) | Extract paginated API data without losing progress after failures. | Python, httpx, SQLite, NDJSON | Cursor checkpoints, bounded retries and idempotent output with a synthetic API simulator. |
+| [flask-operations-dashboard-lab](https://github.com/guilherme-lacerda-tech/flask-operations-dashboard-lab) | Make support operations status visible in a local browser dashboard. | Python, Flask, SQLite, JavaScript | Real dashboard screenshot, SLA calculations, queue workload metrics and actionable JSON endpoints. |
+| [operations-automation-platform](https://github.com/guilherme-lacerda-tech/operations-automation-platform) | Model a backend automation platform with production-style layering. | Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic | Service/repository layers, migrations, Docker Compose, API docs and synthetic automation rules. |
+| [api-integration-playground](https://github.com/guilherme-lacerda-tech/api-integration-playground) | Demonstrate resilient integration behavior under common API failures. | Python, typed client, mock API, PyTest | Auth refresh, pagination, retry/backoff, timeout, rate-limit and normalization scenarios. |
+| [data-etl-automation-lab](https://github.com/guilherme-lacerda-tech/data-etl-automation-lab) | Process operational data with validation, deduplication and persistence. | Python, SQLAlchemy, SQLite/PostgreSQL, CSV/JSON | Auditable ETL report, invalid-row reasons, manifest output and relational persistence. |
 
 ## Specialized Projects
 
@@ -41,7 +43,9 @@ The main portfolio repositories include:
 
 - GitHub Issues, feature branches, Pull Requests and releases.
 - GitHub Actions CI with Ruff, PyTest and coverage.
+- CodeQL, dependency review and Dependabot on the main projects.
 - Professional READMEs with Mermaid diagrams and quick-start commands.
+- Architecture docs, ADRs and short contribution guides where they add signal.
 - Synthetic datasets and examples.
 - Security notes and disclaimers.
 - Docker where it adds value.
