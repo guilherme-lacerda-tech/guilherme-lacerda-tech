@@ -1,80 +1,141 @@
 # Guilherme Lacerda
 
-Analista Tecnico de Sistemas e Integracoes com foco em IoT, telemetria, Python, SQL, Power BI, suporte N2/N3, automacao operacional e validacao de hardware/firmware.
+Python | Automation | Systems Integration | Solutions Engineering
 
-## Aviso de portfolio sanitizado
+I build independent public projects that demonstrate operational automation,
+API integration, data processing, backend foundations and hardware/software
+integration using only synthetic data and fictional scenarios.
 
-Este perfil e os repositorios destacados foram preparados como portfolio tecnico sanitizado. Nao contem dados reais de clientes, credenciais, endpoints privados, logs operacionais, placas, seriais, chips ou arquivos de producao.
+## Portfolio Safety
 
-## Posicionamento
+All public projects in this profile are independent portfolio implementations.
+They do not contain employer or client source code, real operational data,
+private endpoints, credentials, real logs, internal rules or proprietary
+architecture.
 
-Atuo na ponte entre operacao, suporte tecnico, dados, software e hardware. Meu foco e transformar problemas reais de campo em diagnosticos, automacoes, documentacao tecnica e ferramentas que ajudem times de suporte, implantacao e engenharia a trabalhar com mais clareza.
+The goal is to demonstrate skills learned through professional experience
+without exposing confidential material.
 
-## Stack principal
+## Current Positioning
 
-`Python` `SQL` `SQLite` `Power BI` `APIs REST` `JSON` `CSV` `GitHub`  
-`Arduino` `ESP32` `CAN Bus` `J1939` `MCP2515` `RS232` `RFID` `SIM7070` `KiCad`
+My strongest direction is:
 
-## Areas de atuacao
+- Python automation.
+- Systems integration.
+- Backend-oriented tooling.
+- Operational data processing.
+- Technical solutions engineering.
 
-- Integracao de sistemas e APIs.
-- Suporte tecnico N2/N3 com analise de logs e evidencias.
-- Automacao operacional com Python.
-- Telemetria, rastreamento veicular, GPS/GPRS/GSM e IoT.
-- Testes de bancada para hardware, firmware e comunicacao serial.
-- Relatorios, indicadores, SQL, SQLite, CSV, planilhas e Power BI.
-- Documentacao tecnica para implantacao, homologacao e validacao.
+Secondary differentiators:
 
-## Projetos em destaque
+- IoT and hardware/software integration.
+- Serial diagnostics.
+- ESP32 and embedded labs.
+- CAN/J1939 bench experimentation.
+- Applied AI for synthetic log triage.
 
-### Python / Automacao / Telemetria
+## Flagship Portfolio Repositories
 
-[`python-telemetry-support-automation`](https://github.com/guilherme-lacerda-tech/python-telemetry-support-automation)
+### Operations / Backend Automation
 
-Pipeline Python sanitizado para automacao de suporte tecnico, telemetria, APIs, relatorios e dados operacionais com dados ficticios.
+[`operations-automation-platform`](https://github.com/guilherme-lacerda-tech/operations-automation-platform)
 
-Tecnologias: `Python` `APIs REST` `JSON` `CSV` `SQLite` `Automacao` `Suporte tecnico`
+Backend-oriented platform for synthetic operational automation. Current version
+uses Python, fictional devices, a mock operations API, generic rules and JSONL
+export. Planned evolution: FastAPI, PostgreSQL, SQLAlchemy, PyTest, Docker,
+GitHub Actions, background jobs and applied AI.
 
-### Dados / SQL / Power BI
+### Support Automation
 
-[`iot-operations-data-dashboard`](https://github.com/guilherme-lacerda-tech/iot-operations-data-dashboard)
+[`python-support-automation-simulator`](https://github.com/guilherme-lacerda-tech/python-support-automation-simulator)
 
-Modelo de dados, SQL e documentacao de dashboard operacional IoT usando somente dados sinteticos.
+Synthetic support automation simulator with fictional tickets, configurable
+rules, queues, states, SQLite storage and reports. Designed to demonstrate
+automation logic without using real tickets or corporate workflows.
 
-Tecnologias: `SQL` `Power BI` `KPI` `CSV sintetico` `Business Intelligence` `Telemetria`
+### API Integration
 
-### Firmware / CAN / J1939
+[`api-integration-playground`](https://github.com/guilherme-lacerda-tech/api-integration-playground)
 
-[`can-reader-j1939-bench-firmware`](https://github.com/guilherme-lacerda-tech/can-reader-j1939-bench-firmware)
+Synthetic API integration playground with simulated authentication, pagination,
+retry, transient failure handling and cache behavior. Planned evolution includes
+timeouts, rate limiting, mocks, tests and structured logging.
 
-Case sanitizado de firmware Arduino para simular e ler frames CAN J1939/FMS em bancada, validar saida RS232 e documentar um fluxo de teste tecnico. Validacao fisica de bancada ainda pendente.
+### Data / ETL Automation
 
-Tecnologias: `Arduino` `MCP2515` `CAN Bus` `J1939` `RS232` `C/C++`
+[`data-etl-automation-lab`](https://github.com/guilherme-lacerda-tech/data-etl-automation-lab)
 
-### ESP32 / IoT / Bancada
+ETL automation lab using synthetic CSV and JSON inputs, validation,
+transformation, SQLite output, summary reports and manifests. Planned evolution:
+PostgreSQL, SQLAlchemy, PyTest, Docker and CI.
 
-[`esp32-can-rfid-sim7070-lab`](https://github.com/guilherme-lacerda-tech/esp32-can-rfid-sim7070-lab)
+### Serial / Hardware Diagnostics
 
-Case sanitizado de testes modulares com ESP32, CAN via MCP2515, RFID RDM6300, SIM7070G, I2C e comunicacao serial. Validacao fisica de bancada ainda pendente.
+[`iot-serial-diagnostics-tool`](https://github.com/guilherme-lacerda-tech/iot-serial-diagnostics-tool)
 
-Tecnologias: `ESP32` `Arduino` `CAN Bus` `RFID` `SIM7070G` `I2C` `UART`
+Generic serial and USB diagnostics foundation using synthetic port data,
+health checks and generated local reports. Planned evolution includes optional
+pyserial support, Windows COM scanning and evidence bundles.
 
-### KiCad / Prototipagem
+### ESP32 / IoT Lab
 
-[`kicad-can-id-devkit-prototype`](https://github.com/guilherme-lacerda-tech/kicad-can-id-devkit-prototype)
+[`esp32-iot-integration-lab`](https://github.com/guilherme-lacerda-tech/esp32-iot-integration-lab)
 
-Case documental de prototipagem KiCad para CAN, identificacao e IoT, com foco em arquitetura, BOM generica e validacao. Estudo tecnico, nao liberado para fabricacao; validacao fisica ainda pendente.
+Public ESP32 IoT integration lab with generic firmware, synthetic serial logs
+and a Python parser. Planned evolution: UART, RFID, CAN, GNSS, cellular module,
+I2C and MQTT using only public documentation and generic hardware.
 
-Tecnologias: `KiCad` `PCB` `CAN Bus` `ESP32` `Hardware` `BOM` `DRC` `ERC`
+### CAN / J1939 Bench
 
-## Foco atual
+[`j1939-can-bench-reader`](https://github.com/guilherme-lacerda-tech/j1939-can-bench-reader)
 
-Busco oportunidades remotas ou hibridas como Analista Tecnico de Sistemas e Integracoes, Technical Support Engineer, Analista de Suporte Tecnico N2/N3, Analista de IoT/Telemetria, Analista de Sistemas Jr/Pleno inicial, Desenvolvedor Python Jr/Automacao, QA Tecnico ou Field Application Engineer Jr.
+Public CAN/J1939 bench reader lab with fictional frames, generic CAN ID parsing,
+Arduino serial demo and bench documentation foundation.
 
-## Contato
+### Applied AI
+
+[`ai-log-triage-lab`](https://github.com/guilherme-lacerda-tech/ai-log-triage-lab)
+
+AI-ready synthetic log triage lab with structured output, classification,
+explanations and suggested actions. Current version starts with a deterministic
+baseline; planned evolution includes Ollama, LLM APIs, validation and agent
+workflows when justified.
+
+## Supporting Repositories
+
+These repositories remain useful as earlier portfolio satellites:
+
+- [`python-telemetry-support-automation`](https://github.com/guilherme-lacerda-tech/python-telemetry-support-automation)
+- [`iot-operations-data-dashboard`](https://github.com/guilherme-lacerda-tech/iot-operations-data-dashboard)
+- [`esp32-can-rfid-sim7070-lab`](https://github.com/guilherme-lacerda-tech/esp32-can-rfid-sim7070-lab)
+- [`can-reader-j1939-bench-firmware`](https://github.com/guilherme-lacerda-tech/can-reader-j1939-bench-firmware)
+- [`kicad-can-id-devkit-prototype`](https://github.com/guilherme-lacerda-tech/kicad-can-id-devkit-prototype)
+
+## Stack In Progress
+
+Current:
+
+`Python` `SQLite` `JSON` `CSV` `Git/GitHub` `Arduino` `ESP32` `CAN` `Serial` `Synthetic Data`
+
+Learning/evolution path:
+
+`Docker` `PostgreSQL` `SQLAlchemy` `PyTest` `FastAPI` `GitHub Actions` `Structured Logging` `MQTT` `Ollama/LLM`
+
+## GitHub Workflow
+
+The new repositories are organized with:
+
+- Public README files.
+- Roadmaps.
+- Security notes.
+- Changelogs.
+- Issue templates.
+- Pull request template.
+- Milestones.
+- Initial issues.
+- First `v0.1.0` releases.
+
+## Contact
 
 - GitHub: `@guilherme-lacerda-tech`
 
-## Palavras-chave ATS
-
-Integracao de Sistemas, Technical Support Engineer, Suporte Tecnico N2/N3, IoT, Telemetria, Python, SQL, SQLite, Power BI, Automacao, Firmware, Hardware, Validacao de Hardware, Validacao de Firmware, APIs REST, JSON, CSV, Dados Operacionais, Analise de Logs, Documentacao Tecnica, Implantacao de Sistemas, Homologacao de Solucoes.
