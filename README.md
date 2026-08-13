@@ -11,7 +11,7 @@ My public portfolio is built from independent, synthetic projects that demonstra
 - Python automation and backend-oriented tooling.
 - Systems integration and resilient API workflows.
 - Data processing, ETL and relational persistence.
-- IoT, R&D and hardware-software integration.
+- Windows diagnostics, IoT, embedded systems and hardware-software integration.
 - Applied AI in progress, starting with measurable deterministic baselines.
 
 ## Portfolio Safety
@@ -23,19 +23,22 @@ All public repositories are independent portfolio implementations. They do not c
 | Project | Problem | Stack | Differentiator |
 | --- | --- | --- | --- |
 | [support-operations-intelligence-platform](https://github.com/guilherme-lacerda-tech/support-operations-intelligence-platform) | Turn noisy operational events into incidents and follow-up actions. | Python, FastAPI, SQLAlchemy, SQLite/PostgreSQL | Database-backed rules, retryable actions, scheduled health sweep, audit history and security automation. |
-| [resumable-api-batch-extractor](https://github.com/guilherme-lacerda-tech/resumable-api-batch-extractor) | Extract paginated API data without losing progress after failures. | Python, httpx, SQLite, NDJSON | Cursor checkpoints, bounded retries and idempotent output with a synthetic API simulator. |
-| [flask-operations-dashboard-lab](https://github.com/guilherme-lacerda-tech/flask-operations-dashboard-lab) | Make support operations status visible in a local browser dashboard. | Python, Flask, SQLite, JavaScript | Real dashboard screenshot, SLA calculations, queue workload metrics and actionable JSON endpoints. |
 | [operations-automation-platform](https://github.com/guilherme-lacerda-tech/operations-automation-platform) | Model a backend automation platform with production-style layering. | Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic | Service/repository layers, migrations, Docker Compose, API docs and synthetic automation rules. |
-| [api-integration-playground](https://github.com/guilherme-lacerda-tech/api-integration-playground) | Demonstrate resilient integration behavior under common API failures. | Python, typed client, mock API, PyTest | Auth refresh, pagination, retry/backoff, timeout, rate-limit and normalization scenarios. |
-| [data-etl-automation-lab](https://github.com/guilherme-lacerda-tech/data-etl-automation-lab) | Process operational data with validation, deduplication and persistence. | Python, SQLAlchemy, SQLite/PostgreSQL, CSV/JSON | Auditable ETL report, invalid-row reasons, manifest output and relational persistence. |
+| [resumable-api-batch-extractor](https://github.com/guilherme-lacerda-tech/resumable-api-batch-extractor) | Extract paginated API data without losing progress after failures. | Python, httpx, SQLite, NDJSON | Cursor checkpoints, bounded retries and idempotent output with a synthetic API simulator. |
+| [usb-serial-driver-diagnostics-lab](https://github.com/guilherme-lacerda-tech/usb-serial-driver-diagnostics-lab) | Diagnose Windows USB serial, driver and COM-port failure modes. | Python, pyserial, Windows/PnP, JSON/HTML reports | Hardware-free simulations plus controlled live probing, VID/PID handling and actionable troubleshooting reports. |
+| [cellular-gnss-tracker-lab](https://github.com/guilherme-lacerda-tech/cellular-gnss-tracker-lab) | Model cellular/GNSS tracker resilience without private firmware or real APNs. | ESP32 concepts, modem AT commands, GNSS, Python tooling | State machine, retry/recovery flows, synthetic logs and explicit simulation-first validation. |
+| [can-j1939-firmware-sniffer-lab](https://github.com/guilherme-lacerda-tech/can-j1939-firmware-sniffer-lab) | Build a public CAN/J1939 sniffer lab around firmware and host-side tooling. | ESP32, MCP2515, CAN/J1939, Python | Extended CAN ID parsing, PGN/source/destination filters, firmware skeleton, statistics and CSV/JSON export. |
 
 ## Specialized Projects
 
-- [ai-log-triage-lab](https://github.com/guilherme-lacerda-tech/ai-log-triage-lab): synthetic log triage with typed deterministic baseline, structured output, labeled dataset and evaluation metrics.
-- [esp32-iot-integration-lab](https://github.com/guilherme-lacerda-tech/esp32-iot-integration-lab): public ESP32 lab structure for UART, RFID, CAN, GNSS, Cellular and future MQTT using generic docs and synthetic logs.
+- [api-integration-playground](https://github.com/guilherme-lacerda-tech/api-integration-playground): resilient integration behavior under auth refresh, pagination, retries, timeout, rate-limit and normalization scenarios.
+- [data-etl-automation-lab](https://github.com/guilherme-lacerda-tech/data-etl-automation-lab): operational data processing with validation, deduplication, manifest output and relational persistence.
+- [flask-operations-dashboard-lab](https://github.com/guilherme-lacerda-tech/flask-operations-dashboard-lab): browser dashboard with SLA calculations, queue workload metrics and actionable JSON endpoints.
 - [iot-serial-diagnostics-tool](https://github.com/guilherme-lacerda-tech/iot-serial-diagnostics-tool): simulation-first serial diagnostics with baud rate, timeout, health checks, evidence capture and optional real port inventory.
-- [python-support-automation-simulator](https://github.com/guilherme-lacerda-tech/python-support-automation-simulator): synthetic support queue workflow with SQLAlchemy, SQLite and audit trail.
 - [j1939-can-bench-reader](https://github.com/guilherme-lacerda-tech/j1939-can-bench-reader): synthetic CAN/J1939 parser for 29-bit identifier decomposition and PGN logic.
+- [esp32-iot-integration-lab](https://github.com/guilherme-lacerda-tech/esp32-iot-integration-lab): public ESP32 lab structure for UART, RFID, CAN, GNSS, Cellular and future MQTT using generic docs and synthetic logs.
+- [ai-log-triage-lab](https://github.com/guilherme-lacerda-tech/ai-log-triage-lab): synthetic log triage with typed deterministic baseline, structured output, labeled dataset and evaluation metrics.
+- [python-support-automation-simulator](https://github.com/guilherme-lacerda-tech/python-support-automation-simulator): synthetic support queue workflow with SQLAlchemy, SQLite and audit trail.
 
 ## Current Technical Evidence
 
@@ -48,12 +51,13 @@ The main portfolio repositories include:
 - Architecture docs, ADRs and short contribution guides where they add signal.
 - Synthetic datasets and examples.
 - Security notes and disclaimers.
+- Branch protection on the strongest portfolio repositories.
 - Docker where it adds value.
 - PostgreSQL and SQLAlchemy where relational persistence is justified.
 
 ## Stack
 
-Current: `Python` `FastAPI` `Flask` `SQLAlchemy` `PostgreSQL` `SQLite` `Docker` `Docker Compose` `PyTest` `Ruff` `GitHub Actions` `REST APIs` `httpx` `ETL` `ESP32` `Serial` `CAN/J1939`
+Current: `Python` `FastAPI` `Flask` `SQLAlchemy` `PostgreSQL` `SQLite` `Docker` `Docker Compose` `PyTest` `Ruff` `GitHub Actions` `REST APIs` `httpx` `ETL` `Windows` `USB Serial` `ESP32` `GNSS` `MCP2515` `CAN/J1939`
 
 Learning path: `Applied AI` `LLM comparison` `MQTT` `CI maturity` `test coverage expansion`
 
@@ -77,6 +81,9 @@ Learning path: `Applied AI` `LLM comparison` `MQTT` `CI maturity` `test coverage
 
 ### IoT / Hardware-Software
 
+- [usb-serial-driver-diagnostics-lab](https://github.com/guilherme-lacerda-tech/usb-serial-driver-diagnostics-lab)
+- [cellular-gnss-tracker-lab](https://github.com/guilherme-lacerda-tech/cellular-gnss-tracker-lab)
+- [can-j1939-firmware-sniffer-lab](https://github.com/guilherme-lacerda-tech/can-j1939-firmware-sniffer-lab)
 - [esp32-iot-integration-lab](https://github.com/guilherme-lacerda-tech/esp32-iot-integration-lab)
 - [iot-serial-diagnostics-tool](https://github.com/guilherme-lacerda-tech/iot-serial-diagnostics-tool)
 - [j1939-can-bench-reader](https://github.com/guilherme-lacerda-tech/j1939-can-bench-reader)
