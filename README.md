@@ -29,7 +29,7 @@ All public repositories are independent portfolio implementations. They do not c
 | [cellular-gnss-tracker-lab](https://github.com/guilherme-lacerda-tech/cellular-gnss-tracker-lab) | Model cellular/GNSS tracker resilience without private firmware or real APNs. | ESP32 concepts, modem AT commands, GNSS, Python tooling | State machine, retry/recovery flows, synthetic logs and explicit simulation-first validation. |
 | [can-j1939-firmware-sniffer-lab](https://github.com/guilherme-lacerda-tech/can-j1939-firmware-sniffer-lab) | Build a public CAN/J1939 sniffer lab around firmware and host-side tooling. | ESP32, MCP2515, CAN/J1939, Python | Extended CAN ID parsing, PGN/source/destination filters, firmware skeleton, statistics and CSV/JSON export. |
 
-For a concise technical catalog of all 14 main projects, see [PORTFOLIO.md](PORTFOLIO.md).
+For a concise technical catalog of all 15 main projects, see [PORTFOLIO.md](PORTFOLIO.md).
 
 ## Specialized Projects
 
@@ -42,12 +42,17 @@ For a concise technical catalog of all 14 main projects, see [PORTFOLIO.md](PORT
 - [ai-log-triage-lab](https://github.com/guilherme-lacerda-tech/ai-log-triage-lab): synthetic log triage with typed deterministic baseline, structured output, labeled dataset and evaluation metrics.
 - [python-support-automation-simulator](https://github.com/guilherme-lacerda-tech/python-support-automation-simulator): synthetic support queue workflow with SQLAlchemy, SQLite and audit trail.
 
+## Infrastructure / Linux / DevOps
+
+- [linux-python-service-operations-lab](https://github.com/guilherme-lacerda-tech/linux-python-service-operations-lab): Linux-focused service operations lab with FastAPI health checks, systemd unit, dedicated service user, environment file, structured logs and safe Bash automation.
+
 ## Current Technical Evidence
 
 The main portfolio repositories include:
 
 - GitHub Issues, feature branches, Pull Requests and releases.
 - GitHub Actions CI with Ruff, PyTest and coverage.
+- ShellCheck and Linux service operations evidence where relevant.
 - CodeQL, dependency review and Dependabot on the main projects.
 - Professional READMEs with Mermaid diagrams and quick-start commands.
 - Architecture docs, ADRs and short contribution guides where they add signal.
@@ -59,7 +64,7 @@ The main portfolio repositories include:
 
 ## Stack
 
-Current: `Python` `FastAPI` `Flask` `SQLAlchemy` `PostgreSQL` `SQLite` `Docker` `Docker Compose` `PyTest` `Ruff` `GitHub Actions` `REST APIs` `httpx` `ETL` `Windows` `USB Serial` `ESP32` `GNSS` `MCP2515` `CAN/J1939`
+Current: `Python` `FastAPI` `Flask` `SQLAlchemy` `PostgreSQL` `SQLite` `Docker` `Docker Compose` `Linux` `systemd` `Bash` `ShellCheck` `PyTest` `Ruff` `GitHub Actions` `REST APIs` `httpx` `ETL` `Windows` `USB Serial` `ESP32` `GNSS` `MCP2515` `CAN/J1939`
 
 Learning path: `Applied AI` `LLM comparison` `MQTT` `CI maturity` `test coverage expansion`
 
@@ -80,6 +85,10 @@ Learning path: `Applied AI` `LLM comparison` `MQTT` `CI maturity` `test coverage
 ### Dashboards / Operations UI
 
 - [flask-operations-dashboard-lab](https://github.com/guilherme-lacerda-tech/flask-operations-dashboard-lab)
+
+### Infrastructure / Linux / DevOps
+
+- [linux-python-service-operations-lab](https://github.com/guilherme-lacerda-tech/linux-python-service-operations-lab)
 
 ### IoT / Hardware-Software
 
