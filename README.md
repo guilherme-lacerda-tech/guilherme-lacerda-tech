@@ -29,6 +29,8 @@ All public repositories are independent portfolio implementations. They do not c
 | [cellular-gnss-tracker-lab](https://github.com/guilherme-lacerda-tech/cellular-gnss-tracker-lab) | Model cellular/GNSS tracker resilience without private firmware or real APNs. | ESP32 concepts, modem AT commands, GNSS, Python tooling | State machine, retry/recovery flows, synthetic logs and explicit simulation-first validation. |
 | [can-j1939-firmware-sniffer-lab](https://github.com/guilherme-lacerda-tech/can-j1939-firmware-sniffer-lab) | Build a public CAN/J1939 sniffer lab around firmware and host-side tooling. | ESP32, MCP2515, CAN/J1939, Python | Extended CAN ID parsing, PGN/source/destination filters, firmware skeleton, statistics and CSV/JSON export. |
 
+For a concise technical catalog of all 14 main projects, see [PORTFOLIO.md](PORTFOLIO.md).
+
 ## Specialized Projects
 
 - [api-integration-playground](https://github.com/guilherme-lacerda-tech/api-integration-playground): resilient integration behavior under auth refresh, pagination, retries, timeout, rate-limit and normalization scenarios.

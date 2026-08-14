@@ -1,81 +1,50 @@
-# Portfolio Tecnico
+# Catálogo Técnico do Portfólio
 
-Este portfolio foi preparado como uma camada publica e sanitizada. Os projetos aqui descritos nao sao copias brutas de ambientes de trabalho. Eles sao cases tecnicos com dados ficticios, nomes genericos e documentacao voltada para recrutadores e revisores tecnicos.
+Este documento resume os 14 projetos autorais principais. O objetivo é ajudar recrutadores e tech leads a navegar além dos pins, sem duplicar todo o README.
 
-Este material nao contem dados reais de clientes, credenciais, endpoints privados, logs operacionais, placas, seriais, chips ou arquivos de producao. Exemplos, saidas, metricas e identificadores foram removidos, substituidos ou generalizados.
+## Projetos
 
-## Linha profissional
+| Name | Category | What it demonstrates | Main stack | Status | CI | Hardware validation | Link |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| support-operations-intelligence-platform | Backend & Automation | Plataforma de operações com regras, filas, incidentes, jobs e auditoria | Python, FastAPI, SQLAlchemy, SQLite/PostgreSQL | Flagship | CI + CodeQL | Not applicable | [repo](https://github.com/guilherme-lacerda-tech/support-operations-intelligence-platform) |
+| operations-automation-platform | Backend & Automation | Backend em camadas com automação, migrações e persistência relacional | Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic | Flagship | CI + CodeQL | Not applicable | [repo](https://github.com/guilherme-lacerda-tech/operations-automation-platform) |
+| resumable-api-batch-extractor | Integration & Data | Extração resiliente de API paginada com checkpoints e saída idempotente | Python, httpx, SQLite, NDJSON | Flagship | CI + CodeQL | Not applicable | [repo](https://github.com/guilherme-lacerda-tech/resumable-api-batch-extractor) |
+| usb-serial-driver-diagnostics-lab | Diagnostics & Tooling | Diagnóstico Windows USB/serial com VID/PID, COM, timeout e relatórios | Python, pyserial, Windows/PnP, JSON/HTML | Flagship | CI + CodeQL | Ready; physical validation pending | [repo](https://github.com/guilherme-lacerda-tech/usb-serial-driver-diagnostics-lab) |
+| cellular-gnss-tracker-lab | IoT & Embedded | Rastreador celular/GNSS com state machine, resiliência e logs sintéticos | ESP32 concepts, AT commands, GNSS, Python | Flagship | CI + Firmware + CodeQL | Ready; physical validation pending | [repo](https://github.com/guilherme-lacerda-tech/cellular-gnss-tracker-lab) |
+| can-j1939-firmware-sniffer-lab | IoT & Embedded | Sniffer CAN/J1939 com firmware skeleton, parser, filtros e export | ESP32, MCP2515, CAN/J1939, Python | Flagship | CI + Firmware + CodeQL | Ready; physical validation pending | [repo](https://github.com/guilherme-lacerda-tech/can-j1939-firmware-sniffer-lab) |
+| flask-operations-dashboard-lab | Backend & Automation | Dashboard operacional com SLA, filas e endpoints JSON | Python, Flask, SQLite, JavaScript | Strong | CI + CodeQL | Not applicable | [repo](https://github.com/guilherme-lacerda-tech/flask-operations-dashboard-lab) |
+| api-integration-playground | Integration & Data | Cliente/API mock com auth refresh, retry, timeout e paginação | Python, REST, mock API, PyTest | Strong | CI + CodeQL | Not applicable | [repo](https://github.com/guilherme-lacerda-tech/api-integration-playground) |
+| data-etl-automation-lab | Integration & Data | ETL sintético com validação, deduplicação, manifest e persistência | Python, SQLAlchemy, CSV/JSON, SQLite/PostgreSQL | Strong | CI + CodeQL | Not applicable | [repo](https://github.com/guilherme-lacerda-tech/data-etl-automation-lab) |
+| iot-serial-diagnostics-tool | Diagnostics & Tooling | Diagnóstico serial genérico com inventário, health checks e evidência | Python, pyserial optional, JSON | Supporting | CI + CodeQL | Software/simulation only | [repo](https://github.com/guilherme-lacerda-tech/iot-serial-diagnostics-tool) |
+| j1939-can-bench-reader | IoT & Embedded | Parser compacto de CAN ID/J1939, PDU1/PDU2 e PGN | Python, CAN/J1939, Arduino demo | Supporting | CI + CodeQL | Software/simulation only | [repo](https://github.com/guilherme-lacerda-tech/j1939-can-bench-reader) |
+| esp32-iot-integration-lab | IoT & Embedded | Fundação genérica ESP32 para módulos, logs sintéticos e docs de bancada | ESP32, Arduino, Python | Supporting | CI + CodeQL | Software/simulation only | [repo](https://github.com/guilherme-lacerda-tech/esp32-iot-integration-lab) |
+| ai-log-triage-lab | Applied AI | Baseline determinístico para triagem de logs sintéticos, sem LLM por enquanto | Python, classificação, métricas | Supporting | CI + CodeQL | Not applicable | [repo](https://github.com/guilherme-lacerda-tech/ai-log-triage-lab) |
+| python-support-automation-simulator | Backend & Automation | Simulador de fila de suporte com regras, SQLite e histórico | Python, SQLAlchemy, SQLite | Supporting | CI + CodeQL | Not applicable | [repo](https://github.com/guilherme-lacerda-tech/python-support-automation-simulator) |
 
-Meu diferencial e conectar hardware, firmware, dados, sistemas e suporte tecnico. Os cases priorizam diagnostico, integracao, validacao e automacao, sem exagerar senioridade e sem expor dados reais.
+## Matriz de Competências
 
-## Cases publicos preparados
+Escala: `Strong`, `Medium`, `Not focus`.
 
-### 1. Python / Automacao / Telemetria
+| Projeto | Python | Backend | Automation | API | Data | Desktop | Windows | IoT | Firmware | CAN/J1939 | GNSS/Cellular | R&D | AI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| support-operations-intelligence-platform | Strong | Strong | Strong | Strong | Medium | Not focus | Not focus | Not focus | Not focus | Not focus | Not focus | Medium | Not focus |
+| operations-automation-platform | Strong | Strong | Strong | Strong | Medium | Not focus | Not focus | Not focus | Not focus | Not focus | Not focus | Medium | Not focus |
+| resumable-api-batch-extractor | Strong | Medium | Strong | Strong | Strong | Not focus | Not focus | Not focus | Not focus | Not focus | Not focus | Medium | Not focus |
+| usb-serial-driver-diagnostics-lab | Strong | Not focus | Medium | Not focus | Medium | Not focus | Strong | Medium | Not focus | Not focus | Not focus | Strong | Not focus |
+| cellular-gnss-tracker-lab | Strong | Not focus | Medium | Not focus | Medium | Not focus | Not focus | Strong | Strong | Not focus | Strong | Strong | Not focus |
+| can-j1939-firmware-sniffer-lab | Strong | Not focus | Medium | Not focus | Medium | Not focus | Not focus | Strong | Strong | Strong | Not focus | Strong | Not focus |
+| flask-operations-dashboard-lab | Strong | Medium | Medium | Medium | Medium | Not focus | Not focus | Not focus | Not focus | Not focus | Not focus | Medium | Not focus |
+| api-integration-playground | Strong | Medium | Medium | Strong | Medium | Not focus | Not focus | Not focus | Not focus | Not focus | Not focus | Medium | Not focus |
+| data-etl-automation-lab | Strong | Medium | Strong | Not focus | Strong | Not focus | Not focus | Not focus | Not focus | Not focus | Not focus | Medium | Not focus |
+| iot-serial-diagnostics-tool | Strong | Not focus | Medium | Not focus | Medium | Not focus | Medium | Medium | Not focus | Not focus | Not focus | Medium | Not focus |
+| j1939-can-bench-reader | Medium | Not focus | Not focus | Not focus | Medium | Not focus | Not focus | Medium | Medium | Strong | Not focus | Medium | Not focus |
+| esp32-iot-integration-lab | Medium | Not focus | Not focus | Not focus | Medium | Not focus | Not focus | Strong | Medium | Medium | Medium | Medium | Not focus |
+| ai-log-triage-lab | Strong | Not focus | Medium | Not focus | Medium | Not focus | Not focus | Not focus | Not focus | Not focus | Not focus | Medium | Medium |
+| python-support-automation-simulator | Strong | Medium | Strong | Not focus | Medium | Not focus | Not focus | Not focus | Not focus | Not focus | Not focus | Medium | Not focus |
 
-[`python-telemetry-support-automation`](https://github.com/guilherme-lacerda-tech/python-telemetry-support-automation)
+## Leitura Rápida
 
-Mostra:
+- Identidade principal: Python, automation, backend e systems integration.
+- Diferenciais: Windows diagnostics, IoT, embedded, cellular/GNSS, CAN/J1939 e R&D.
+- Regra de segurança do portfólio: todos os dados públicos são sintéticos; não há código corporativo, endpoints internos, identificadores reais, logs privados ou documentação interna.
 
-- Pipeline Python com dados ficticios.
-- Organizacao de eventos sinteticos de telemetria.
-- Exemplo de triagem tecnica para suporte N2/N3.
-- Estrutura para APIs, JSON, CSV, SQLite e relatorios.
-
-### 2. Dados / SQL / Power BI
-
-[`iot-operations-data-dashboard`](https://github.com/guilherme-lacerda-tech/iot-operations-data-dashboard)
-
-Mostra:
-
-- Modelo de dados ficticio para operacao IoT.
-- Consultas SQL para indicadores e fila de atencao.
-- Planejamento de dashboard Power BI sem arquivo PBIX real.
-- Dados sinteticos documentados em `data/sample/`.
-
-### 3. Firmware / CAN / J1939
-
-[`can-reader-j1939-bench-firmware`](https://github.com/guilherme-lacerda-tech/can-reader-j1939-bench-firmware)
-
-Mostra:
-
-- Simulacao de rede J1939/FMS em bancada.
-- Leitura CAN com MCP2515.
-- Saida RS232 em formato legado de 8 campos.
-- Comandos de teste, status e diagnostico.
-- Compilacao validada com `arduino-cli`.
-- Validacao fisica de bancada ainda pendente.
-
-### 4. ESP32 / IoT / Bancada
-
-[`esp32-can-rfid-sim7070-lab`](https://github.com/guilherme-lacerda-tech/esp32-can-rfid-sim7070-lab)
-
-Mostra:
-
-- Validacao modular de CAN via MCP2515.
-- Leitura RFID RDM6300.
-- Teste integrado CAN + RFID.
-- Comunicacao AT com SIM7070G.
-- Scanner I2C para perifericos de bancada.
-- Compilacao validada com `arduino-cli`.
-- Validacao fisica de bancada ainda pendente.
-
-### 5. KiCad / Prototipagem
-
-[`kicad-can-id-devkit-prototype`](https://github.com/guilherme-lacerda-tech/kicad-can-id-devkit-prototype)
-
-Mostra:
-
-- Arquitetura generica de devkit CAN + identificacao.
-- BOM generica para estudo.
-- Checklist de bancada.
-- Notas de DRC/ERC como processo de validacao.
-- Case documental, nao liberado para fabricacao.
-- Validacao fisica ainda pendente.
-
-## Regras de publicacao
-
-- Nao publicar repositorios originais.
-- Nao publicar historico Git antigo.
-- Nao publicar dados reais, logs, bancos, planilhas, endpoints, tokens, seriais, placas ou chips.
-- Usar placeholders quando for necessario representar informacao sensivel.
-- Validar cada repositorio com auditoria antes de commit ou push.
