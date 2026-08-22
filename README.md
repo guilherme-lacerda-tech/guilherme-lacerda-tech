@@ -23,7 +23,7 @@ All public repositories are independent portfolio implementations. They do not c
 | Project | Problem | Stack | Differentiator |
 | --- | --- | --- | --- |
 | [support-operations-intelligence-platform](https://github.com/guilherme-lacerda-tech/support-operations-intelligence-platform) | Turn noisy operational events into incidents and follow-up actions. | Python, FastAPI, SQLAlchemy, SQLite/PostgreSQL | Database-backed rules, retryable actions, scheduled health sweep, audit history and security automation. |
-| [operations-automation-platform](https://github.com/guilherme-lacerda-tech/operations-automation-platform) | Model a backend automation platform with production-style layering. | Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic | Service/repository layers, migrations, Docker Compose, API docs and synthetic automation rules. |
+| [operations-automation-platform](https://github.com/guilherme-lacerda-tech/operations-automation-platform) | Model a backend automation platform with production-style layering. | Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic | Service/repository layers, migrations, Docker Compose, RBAC, audit trail and synthetic automation rules. |
 | [resumable-api-batch-extractor](https://github.com/guilherme-lacerda-tech/resumable-api-batch-extractor) | Extract paginated API data without losing progress after failures. | Python, httpx, SQLite, NDJSON | Cursor checkpoints, bounded retries and idempotent output with a synthetic API simulator. |
 | [usb-serial-driver-diagnostics-lab](https://github.com/guilherme-lacerda-tech/usb-serial-driver-diagnostics-lab) | Diagnose Windows USB serial, driver and COM-port failure modes. | Python, pyserial, Windows/PnP, JSON/HTML reports | Hardware-free simulations plus controlled live probing, VID/PID handling and actionable troubleshooting reports. |
 | [cellular-gnss-tracker-lab](https://github.com/guilherme-lacerda-tech/cellular-gnss-tracker-lab) | Model cellular/GNSS tracker resilience without private firmware or real APNs. | ESP32 concepts, modem AT commands, GNSS, Python tooling | State machine, retry/recovery flows, synthetic logs and explicit simulation-first validation. |
@@ -50,7 +50,8 @@ For a concise technical catalog of all 15 main projects, see [PORTFOLIO.md](PORT
 
 The main portfolio repositories include:
 
-- GitHub Issues, feature branches, Pull Requests and releases.
+- GitHub Issues, feature branches and Pull Requests.
+- Published flagship repositories validated through GitHub Actions on 2026-08-22.
 - GitHub Actions CI with Ruff, PyTest and coverage.
 - ShellCheck and Linux service operations evidence where relevant.
 - CodeQL, dependency review and Dependabot on the main projects.
@@ -60,7 +61,9 @@ The main portfolio repositories include:
 - Security notes and disclaimers.
 - Branch protection on the strongest portfolio repositories.
 - Docker where it adds value.
-- PostgreSQL and SQLAlchemy where relational persistence is justified.
+- PostgreSQL 16.15 validated through Docker Compose in `operations-automation-platform`.
+
+For publication status and safe LinkedIn/resume claims, see [PORTFOLIO_EXECUTION_STATUS.md](PORTFOLIO_EXECUTION_STATUS.md).
 
 ## Stack
 
